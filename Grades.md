@@ -1,13 +1,21 @@
 # Grades
 
-**Each run gets its own grade**, out of 20, given when the run ends:
+**Each run gets its own grade**, out of 20, given when the run ends. Simple enough to work out by hand:
 
-- **12 to start with** (setting "Starting grade"),
-- **hearts lost compared with the class**: fewer than the others raises it, more lowers it,
-- **bons points** compared with the class (±0.5 each, ±5 at most),
-- **-5 for whoever makes the class lose the run** (setting "Defeat").
+| | |
+|---|---|
+| Start | **14** |
+| Each heart you lost | **-1** |
+| Each heart you gave back to the class (golden apple, potion…) | **+1** |
+| Each bon point of the run (a validated step gives one) | **+1** |
+| Each mauvais point | **-1** |
+| You made the class lose the run | **-5** |
 
-**The grade shown** on the report cards is the **average of the pupil's last 5 runs** (setting "Graded runs"). Before any graded run, it is the starting grade. Click a report card on the board to see every counted run, its grade, and a skull on the runs that pupil lost.
+The grade stays between 0 and 20. Example: 4 hearts lost, 2 given back, 1 bon point: 14 - 4 + 2 + 1 = **13**. Lose the whole bar on your own: 0.
+
+The health bar is shared, so over a run the whole class can never lose more than 10 hearts once the hearts given back are taken off: a long run costs no more than a short one.
+
+**The grade shown** on the report cards is the **average of the pupil's last 5 runs**. Click a report card on the board for every counted run: hearts lost, hearts given back, points, a skull on the runs that pupil lost, the grade.
 
 **The diploma's mention**, read by Miss Boulon when the dragon is beaten, comes from that average:
 
@@ -19,14 +27,23 @@
 | 10 or more | Pass (passable) |
 | under 10 | No mention (sans mention) |
 
-The three settings change live from her computer ([[Options]]), with `/run notes depart|defaite|runs <value>`, or in `config.json`.
+Every value above (start, per heart, per point, defeat, how many runs) changes live from her computer ([[Options]]) or in `config.json`.
 
 ## Français
 
-**Chaque run a sa note** sur 20, donnée à la fin de la run : **12 de départ**, puis les **cœurs perdus comparés à la classe**, les **bons points** comparés à la classe (±0,5 chacun, ±5 au plus), et **-5 pour qui fait perdre la run**.
+**Chaque run a sa note** sur 20, donnée à la fin de la run, et qu'on peut calculer de tête :
 
-**La note affichée** sur les fiches est la **moyenne des 5 dernières runs** de l'élève ; avant toute run notée, c'est la note de départ. Un clic sur une fiche du tableau montre chaque run comptée, sa note, et une tête de mort sur les runs que l'élève a fait perdre.
+- **14** de départ ;
+- **-1** par cœur perdu, **+1** par cœur rendu à la classe (pomme dorée, potion…) ;
+- **+1** par bon point de la run (chaque étape validée en donne un), **-1** par mauvais point ;
+- **-5** pour qui fait perdre la run.
+
+La note reste entre 0 et 20. Exemple : 4 cœurs perdus, 2 rendus, 1 bon point : 14 - 4 + 2 + 1 = **13**. Perdre toute la barre à soi seul : 0.
+
+La barre étant commune, la classe ne peut jamais perdre plus de 10 cœurs sur une run une fois les cœurs rendus retirés : une longue run ne coûte pas plus qu'une courte.
+
+**La note affichée** sur les fiches est la **moyenne des 5 dernières runs**. Un clic sur une fiche du tableau donne le détail de chaque run : cœurs perdus, cœurs rendus, points, une tête de mort sur les runs perdues par l'élève, la note.
 
 **La mention du diplôme** vient de cette moyenne : très bien dès 16, bien dès 14, assez bien dès 12, passable dès 10, sinon sans mention.
 
-Les trois réglages se changent en direct depuis l'ordinateur de la maîtresse ([[Options]]), avec `/run notes depart|defaite|runs <valeur>`, ou dans `config.json`.
+Toutes ces valeurs (départ, par cœur, par point, défaite, nombre de runs) se changent en direct depuis l'ordinateur de la maîtresse ([[Options]]) ou dans `config.json`.

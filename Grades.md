@@ -12,6 +12,7 @@
 | Each hidden objective (the first chest looted, the class's record, a clean run, the dragon) | **+1** |
 | Each penalty point: a fall (2), fire, lava or drowning (1), hunger damage (1), hitting a classmate (3) | **-1** |
 | You made the class lose the run | **-5** |
+| You used the spawn egg hidden in a barrel at the back of the class (a random one each run) | **-5**, cheating |
 
 Bons points, penalties and the chest are conduct rules: each one is switched on in the Conduct tab. The grade stays between 0 and 20. Example: 4 hearts lost, 2 given back, 1 step: 14 - 4 + 2 + 1 = **13**. Lose the whole bar on your own: 0.
 
@@ -39,7 +40,8 @@ Every value above (start, step, bon point, hidden objective, penalty, heart lost
 - **-1** par cœur perdu, **+1** par cœur rendu à la classe (pomme dorée, potion…) ;
 - **+1** par étape validée, **+1** par bon point (soigner, nourrir, sauver la classe), **+1** par objectif caché (premier coffre pillé, record de la classe, run sans casse, dragon) ;
 - **-1** par point de malus : chute (2), feu, lave ou noyade (1), dégâts de faim (1), taper un camarade (3) ;
-- **-5** pour qui fait perdre la run.
+- **-5** pour qui fait perdre la run ;
+- **-5** pour triche : utiliser l'œuf d'apparition caché dans un tonneau au fond de la classe (un au hasard à chaque run).
 
 Bons points, malus et le coffre sont des règles de conduite : chacune s'active dans l'onglet Conduite. La note reste entre 0 et 20. Exemple : 4 cœurs perdus, 2 rendus, 1 étape : 14 - 4 + 2 + 1 = **13**. Perdre toute la barre à soi seul : 0.
 

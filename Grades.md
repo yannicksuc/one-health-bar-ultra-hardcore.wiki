@@ -7,11 +7,12 @@
 | Start | **14** |
 | Each heart you lost | **-1** |
 | Each heart you gave back to the class (golden apple, potion…) | **+1** |
-| Each bon point of the run (a validated step gives one) | **+1** |
+| Each step you validate | **+1** |
+| Each other bon point of the run (record, conduct…) | **+1** |
 | Each mauvais point | **-1** |
 | You made the class lose the run | **-5** |
 
-The grade stays between 0 and 20. Example: 4 hearts lost, 2 given back, 1 bon point: 14 - 4 + 2 + 1 = **13**. Lose the whole bar on your own: 0.
+The grade stays between 0 and 20. Example: 4 hearts lost, 2 given back, 1 step: 14 - 4 + 2 + 1 = **13**. Lose the whole bar on your own: 0.
 
 The health bar is shared, so over a run the whole class can never lose more than 10 hearts once the hearts given back are taken off: a long run costs no more than a short one.
 
@@ -27,7 +28,7 @@ The health bar is shared, so over a run the whole class can never lose more than
 | 10 or more | Pass (passable) |
 | under 10 | No mention (sans mention) |
 
-Every value above (start, per heart, per point, defeat, how many runs) changes live from her computer ([[Options]]) or in `config.json`.
+Every value above (start, step, bon point, mauvais point, heart lost, heart given back, defeat, how many runs) changes live in the Grades tab of her computer ([[Options]]), or in `config.json`.
 
 ## Français
 
@@ -35,10 +36,10 @@ Every value above (start, per heart, per point, defeat, how many runs) changes l
 
 - **14** de départ ;
 - **-1** par cœur perdu, **+1** par cœur rendu à la classe (pomme dorée, potion…) ;
-- **+1** par bon point de la run (chaque étape validée en donne un), **-1** par mauvais point ;
+- **+1** par étape validée, **+1** par autre bon point de la run (record, conduite…), **-1** par mauvais point ;
 - **-5** pour qui fait perdre la run.
 
-La note reste entre 0 et 20. Exemple : 4 cœurs perdus, 2 rendus, 1 bon point : 14 - 4 + 2 + 1 = **13**. Perdre toute la barre à soi seul : 0.
+La note reste entre 0 et 20. Exemple : 4 cœurs perdus, 2 rendus, 1 étape : 14 - 4 + 2 + 1 = **13**. Perdre toute la barre à soi seul : 0.
 
 La barre étant commune, la classe ne peut jamais perdre plus de 10 cœurs sur une run une fois les cœurs rendus retirés : une longue run ne coûte pas plus qu'une courte.
 
@@ -46,4 +47,4 @@ La barre étant commune, la classe ne peut jamais perdre plus de 10 cœurs sur u
 
 **La mention du diplôme** vient de cette moyenne : très bien dès 16, bien dès 14, assez bien dès 12, passable dès 10, sinon sans mention.
 
-Toutes ces valeurs (départ, par cœur, par point, défaite, nombre de runs) se changent en direct depuis l'ordinateur de la maîtresse ([[Options]]) ou dans `config.json`.
+Toutes ces valeurs (départ, étape, bon point, mauvais point, cœur perdu, cœur rendu, défaite, nombre de runs) se changent en direct dans l'onglet Notes de l'ordinateur de la maîtresse ([[Options]]), ou dans `config.json`.

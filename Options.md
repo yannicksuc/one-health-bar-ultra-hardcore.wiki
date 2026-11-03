@@ -2,7 +2,7 @@
 
 ## The teacher's computer
 
-On the left of her desk. Look at it and **right-click**: the game options, written in chalk like her board. Left click raises or switches on, right click lowers or switches off; hover an option to see what it does. Only the **world's host** (singleplayer, LAN) or an **operator** can change them; everyone else can read them.
+On the left of her desk. Look at it and **right-click**: the game options, written in chalk like her board, in three tabs (Game, Grades, Conduct). Left click raises or switches on, right click lowers or switches off; hover an option to see what it does. Only the **world's host** (singleplayer, LAN) or an **operator** can change them; everyone else can read them.
 
 | Column | Option | What it does |
 |---|---|---|
@@ -11,11 +11,14 @@ On the left of her desk. Look at it and **right-click**: the game options, writt
 | | Punishments | The crypt and its forfeits for whoever makes the class lose too often. |
 | | Chatter | How much Miss Boulon talks: quiet, normal, chatty. |
 | | Theme | Pink or building site colours. |
-| Grades | Graded runs | How many last runs the grade averages (5). |
-| | Starting grade | 14. |
-| | Defeat | Points taken off for losing the run (5). |
-| | Per heart | Taken off per heart lost, given back per heart restored to the class (1). |
-| | Per point | Added per bon point, taken off per mauvais point (1). |
+| Grades | Starting grade | 14. |
+| | Step validated | +1 each. |
+| | Bon point | +1 each (other than a step's). |
+| | Mauvais point | -1 each. |
+| | Heart lost | -1 each. |
+| | Heart given back | +1 each (golden apple, potion…). |
+| | Defeat | -5 for losing the run. |
+| | Graded runs | How many last runs the grade averages (5). The tab writes the whole formula out. |
 | Conduct | 8 rules | Off by default. Heal (+1 per 2 hearts given back), feed (+1), save (+2), first chest (+1), hit a classmate (-3), fall (-2), fire, lava or drowning (-1), hunger damage (-1). |
 
 Below: **Edit the classroom** (the classroom workshop; `/run classe sauver` saves it), **Wiki**, **Credits**.
@@ -26,10 +29,10 @@ Everything is also in `<world>/sharedhearts/config.json`: `recompenses` (grades,
 
 ## Français
 
-**L'ordinateur de la maîtresse**, à gauche de son bureau : on le vise, **clic droit**, et les options de la partie s'écrivent à la craie comme sur son tableau. Clic gauche pour augmenter ou activer, clic droit pour diminuer ou couper ; le survol explique chaque option. Seuls **l'hôte du monde** ou un **op** peuvent les changer, les autres les lisent.
+**L'ordinateur de la maîtresse**, à gauche de son bureau : on le vise, **clic droit**, et les options de la partie s'écrivent à la craie comme sur son tableau, en trois onglets (Partie, Notes, Conduite). Clic gauche pour augmenter ou activer, clic droit pour diminuer ou couper ; le survol explique chaque option. Seuls **l'hôte du monde** ou un **op** peuvent les changer, les autres les lisent.
 
 - **Partie** : Mode (**Ultra** par défaut, aucune régénération naturelle ; **Hardcore**, la vie remonte toute seule), Faim liée (en hardcore, personne ne régénère tant qu'un coéquipier a faim), Punitions (la crypte), Bavardage de Maîtresse Boulon, Thème (rose ou chantier).
-- **Notes** : Runs notées (5), Note de départ (14), Défaite (5 points retirés), Par cœur (1), Par point (1).
+- **Notes** : Note de départ (14), Étape validée (+1), Bon point (+1), Mauvais point (-1), Cœur perdu (-1), Cœur rendu (+1), Défaite (-5), Runs notées (5). L'onglet écrit la formule complète.
 - **Conduite** : les 8 règles, coupées par défaut (soigner, nourrir, sauver, premier coffre, taper un camarade, chute, feu ou lave ou noyade, faim).
 
 En bas : **Éditer la classe**, **Wiki**, **Crédits**. Tout est aussi dans `<monde>/sharedhearts/config.json`.

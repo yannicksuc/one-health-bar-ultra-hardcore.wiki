@@ -1,0 +1,33 @@
+# Options
+
+## The teacher's computer
+
+On the left of her desk. Look at it and **right-click**: the game options, written in chalk like her board. Left click raises or switches on, right click lowers or switches off; hover an option to see what it does. Only the **world's host** (singleplayer, LAN) or an **operator** can change them; everyone else can read them.
+
+| Column | Option | What it does |
+|---|---|---|
+| Game | Mode | **Ultra** (default): no natural regeneration during the run. **Hardcore**: health comes back on its own. |
+| | Linked hunger | In hardcore: nobody regenerates while a teammate's hunger bar is not full (their heads show above the hunger bar). |
+| | Punishments | The crypt and its forfeits for whoever makes the class lose too often. |
+| | Chatter | How much Miss Boulon talks: quiet, normal, chatty. |
+| | Theme | Pink or building site colours. |
+| Grades | Graded runs | How many last runs the grade averages (5). |
+| | Starting grade | 12. |
+| | Defeat | Points taken off for losing the run (5). |
+| Conduct | 8 rules | Off by default. Heal (+1 per 2 hearts given back), feed (+1), save (+2), first chest (+1), hit a classmate (-3), fall (-2), fire, lava or drowning (-1), hunger damage (-1). |
+
+Below: **Edit the classroom** (the classroom workshop; `/run classe sauver` saves it), **Wiki**, **Credits**.
+
+## config.json
+
+Everything is also in `<world>/sharedhearts/config.json`: `recompenses` (grades, mode, conduct rules, class rewards) and `donjon` (punishments).
+
+## Français
+
+**L'ordinateur de la maîtresse**, à gauche de son bureau : on le vise, **clic droit**, et les options de la partie s'écrivent à la craie comme sur son tableau. Clic gauche pour augmenter ou activer, clic droit pour diminuer ou couper ; le survol explique chaque option. Seuls **l'hôte du monde** ou un **op** peuvent les changer, les autres les lisent.
+
+- **Partie** : Mode (**Ultra** par défaut, aucune régénération naturelle ; **Hardcore**, la vie remonte toute seule), Faim liée (en hardcore, personne ne régénère tant qu'un coéquipier a faim), Punitions (la crypte), Bavardage de Maîtresse Boulon, Thème (rose ou chantier).
+- **Notes** : Runs notées (5), Note de départ (12), Défaite (5 points retirés).
+- **Conduite** : les 8 règles, coupées par défaut (soigner, nourrir, sauver, premier coffre, taper un camarade, chute, feu ou lave ou noyade, faim).
+
+En bas : **Éditer la classe**, **Wiki**, **Crédits**. Tout est aussi dans `<monde>/sharedhearts/config.json`.

@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Installation]]
+- [[Server]]
 - [[How to play|How-to-play]]
 - [[Grades]]
 - [[Options]]

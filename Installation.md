@@ -12,7 +12,7 @@ Minecraft 26.3, Fabric Loader, with **Fabric API** and **GeckoLib**. Put [the mo
 
 - **Singleplayer**: create a world, you arrive in the class corridor.
 - **LAN**: in your world, Esc, "Open to LAN".
-- **Dedicated server**: a Fabric 26.3 server with Fabric API, GeckoLib and the mod in `mods/` (Lithium, FerriteCore and Simple Voice Chat too with the modpack). 26.3 servers start with the whitelist on (`white-list=true`): `/whitelist add <name>` or `/whitelist off`.
+- **Dedicated server**: a Fabric 26.3 server with Fabric API, GeckoLib and the mod in `mods/` (Lithium, FerriteCore and Simple Voice Chat too with the modpack). 26.3 servers start with the whitelist on (`white-list=true`): `/whitelist add <name>` or `/whitelist off`. Step by step: [[Server]].
 
 Each world keeps its own run, in the `sharedhearts` folder of the world save.
 
@@ -22,6 +22,6 @@ Each world keeps its own run, in the `sharedhearts` folder of the world save.
 
 **Le mod seul** : Minecraft 26.3, Fabric Loader, avec **Fabric API** et **GeckoLib**. [Le mod](https://www.curseforge.com/minecraft/mc-mods/one-health-bar-ultra-hardcore) dans `mods/`, chez chaque joueur et sur le serveur.
 
-**À plusieurs** : en solo, créer un monde ; en LAN, Échap puis « Ouvrir au réseau local » ; en serveur dédié, un serveur Fabric 26.3 avec Fabric API, GeckoLib et le mod. En 26.3 la liste blanche est active par défaut : `/whitelist add <pseudo>` ou `/whitelist off`.
+**À plusieurs** : en solo, créer un monde ; en LAN, Échap puis « Ouvrir au réseau local » ; en serveur dédié, un serveur Fabric 26.3 avec Fabric API, GeckoLib et le mod. En 26.3 la liste blanche est active par défaut : `/whitelist add <pseudo>` ou `/whitelist off`. Pas à pas : [[Server]].
 
 Chaque monde a sa propre run (dossier `sharedhearts` dans la sauvegarde).
